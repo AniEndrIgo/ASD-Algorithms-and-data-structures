@@ -8,10 +8,6 @@ def external_sort(numbers, chunk_size):
         chunk.sort()
         chunks.append(chunk)
 
-    print("Отсортированные части:")
-    for chunk in chunks:
-        print(chunk)
-
     while len(chunks) > 1:
         new_chunks = []
 
